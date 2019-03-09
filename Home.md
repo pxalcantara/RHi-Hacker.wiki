@@ -1,1 +1,2 @@
-Welcome to the RHi-Hacker wiki!
+Bem vindo ao RHi-Hacker wiki!
+
